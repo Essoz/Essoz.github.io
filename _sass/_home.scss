@@ -309,6 +309,34 @@
   font-size: 18px;
 }
 
+.home-service dl,
+.home-mentoring p {
+  margin: 10px 0 0;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.home-service dl > div {
+  margin-top: 6px;
+}
+
+.home-service dt,
+.home-service dd {
+  display: inline;
+  margin: 0;
+}
+
+.home-service dt::after {
+  content: ": ";
+}
+
+.home-mentoring > a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .home-footer {
   display: grid;
   grid-template-columns: 300px minmax(0, 1fr);
@@ -493,7 +521,9 @@
     font-size: 16px;
   }
 
-  .home-recent__advisor {
+  .home-recent__advisor,
+  .home-service dl,
+  .home-mentoring p {
     font-size: 16px;
   }
 

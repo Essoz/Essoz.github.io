@@ -44,7 +44,12 @@
             <ul>
               {% for item in page.home_nav %}
                 <li>
-                  <a href="{{ item.url | relative_url }}">{{ item.label }}</a>
+                  {% assign first_character = item.url | slice: 0 %}
+                  {% if first_character == '#' %}
+                    <a href="{{ item.url }}">{{ item.label }}</a>
+                  {% else %}
+                    <a href="{{ item.url | relative_url }}">{{ item.label }}</a>
+                  {% endif %}
                 </li>
               {% endfor %}
             </ul>
@@ -76,6 +81,25 @@
                 </article>
               {% endfor %}
             </div>
+          </section>
+
+          <section class="home-recent home-service" aria-labelledby="service">
+            <h2 id="service">Academic service</h2>
+            <dl>
+              {% for item in page.academic_service %}
+                <div>
+                  <dt>{{ item.role }}</dt>
+                  <dd>{{ item.venue }}</dd>
+                </div>
+              {% endfor %}
+            </dl>
+          </section>
+
+          <section class="home-recent home-mentoring" aria-labelledby="mentoring">
+            <h2 id="mentoring">Mentoring conversations</h2>
+            <p>{{ page.mentoring.description }}</p>
+            <p>{{ page.mentoring.invitation }}</p>
+            <a href="mailto:{{ page.email | encode_email }}?subject=Research%20mentoring%20chat">Email me to set up a chat</a>
           </section>
 
           <section class="home-recent" aria-labelledby="recent-heading">

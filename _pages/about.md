@@ -21,6 +21,10 @@ home_nav:
     url: /cv/
   - label: Writing
     url: /blog/
+  - label: Service
+    url: "#service"
+  - label: Mentoring
+    url: "#mentoring"
 
 lead_research:
   - year: 2026
@@ -43,6 +47,16 @@ lead_research:
     title: Xpert
     description: LLM-based query recommendations for production incident management.
     url: "/publications/#10.1145/3597503.3639081"
+
+academic_service:
+  - role: Program Committee
+    venue: SANER 2027, Tool Demo Track
+  - role: Journal Reviewer
+    venue: ACM Transactions on Software Engineering and Methodology (TOSEM)
+
+mentoring:
+  description: I’m happy to talk with undergraduates and students from groups underrepresented in computing about getting started in research, finding a lab, or deciding whether grad school is right for them.
+  invitation: If you’d like to chat, email me a few lines about yourself and what’s on your mind. No polished research plan needed.
 
 recent:
   - date: Mar 2026
