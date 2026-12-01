@@ -70,5 +70,5 @@ email: jyuxuan@umich.edu
 scholar_url: https://scholar.google.com/citations?user=7Kh7G2AAAAAJ
 github_url: https://github.com/Essoz
 advisor_name: Prof. Ryan Huang
-advisor_url: https://web.eecs.umich.edu/~ryanph/
+advisor_url: https://orderlab.io/team/
 ---
