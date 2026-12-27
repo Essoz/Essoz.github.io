@@ -1,9 +1,17 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"NeurIPS":
+  color: "#087b7c"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"FSE":
+  color: "#087b7c"
 
-"Vision":
-  color: "#009f36"
+"OSDI":
+  color: "#087b7c"
+
+"NSDI":
+  color: "#087b7c"
+
+"ICSE":
+  color: "#087b7c"
+
+"SOSP":
+  color: "#087b7c"

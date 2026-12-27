@@ -2,10 +2,10 @@
   type: map
   contents:
     - name: Full Name
-      value: Yuxuan (Matt) Jiang
+      value: Yuxuan Jiang
     - name: Email
-      value: yuxuanj9 at illinois dot edu
-    - name: Github
+      value: jyuxuan at umich dot edu
+    - name: GitHub
       value: https://github.com/Essoz
     - name: Languages
       value: English, Mandarin
@@ -13,74 +13,75 @@
 - title: Education
   type: time_table
   contents:
-    - title: B.Eng in Computer Engineering
-      institution: University of Illinois Urbana-Champaign, IL, USA
-      year: 2019 - 2023
-    - title: B.Eng in Electronics and Computer Engineering
-      institution: Zhejiang University, Hangzhou, China
+    - title: Ph.D. in Computer Science and Engineering (M.S.E. earned Apr 2026)
+      institution: University of Michigan, Ann Arbor, MI, USA
+      year: 2023 - Present
+    - title: B.Eng. in Electrical and Computer Engineering & B.S. in Computer Engineering
+      institution: Zhejiang University & University of Illinois Urbana-Champaign
       year: 2019 - 2023
 
-- title: Research & Work Experience
+- title: Research & Industry Experience
   type: time_table
   contents:
-    - title: Cloud Architecture Research Intern
-      institution: Microsoft Research, Beijing, China
-      year: Oct 2022 - Present
+    - title: Doctoral Researcher
+      institution: University of Michigan, Ann Arbor, MI, USA
+      year: Aug 2023 - Present
       description:
-        - Supervised by Dr. Shilin He at the DKI group
-        - Research on common cloud architecture problems and solutions
-        - The internship just started, so stay tuned for more!
+        - Studying methods for detecting errors in machine-learning and distributed software systems.
+        - Developed TrainCheck and DistDebug-Bench.
 
-    - title: Research Assistant
-      institution: University of Illinois Urbana-Champaign, IL, USA
-      year: Feb 2022 - Present
+    - title: Research Intern
+      institution: Microsoft Research, Systems Innovation Group, Redmond, WA, USA
+      year: May - Aug 2025
       description:
-        - Working with Prof. Tianyin Xu at UIUC and Prof. Owolabi Legunsen at Cornell University to address correctness issues in cloud management programs
-        - Built an automatic deep-semantic bug finding tool for Kubernetes operators
-        - The project is under submission, so stay tuned for more!
+        - Co-developed Comfey, an agentic framework for triaging production cloud incidents (FSE 2026 Industry Track).
 
-    - title: Research Assistant (Remote)
-      institution: University of Illinois Urbana-Champaign, IL, USA
-      year: May 2021 - Feb 2022
+    - title: Research Intern
+      institution: Microsoft Research Asia, Beijing, China
+      year: Oct 2022 - Jul 2023
       description:
-        - Supervised by Prof. Tianyin Xu at UIUC
-        - Wrote scripts to automatically setup test environment on Azure Cloud
-        - Implemented Role-based fail-slowness injection
-        - Found performance bugs in etcd and PolarDB
-        - https://github.com/xlab-uiuc/slooo
+        - Built Xpert, an LLM-based query recommendation framework for cloud incident management (ICSE 2024).
+
+    - title: Undergraduate Researcher
+      institution: University of Illinois Urbana-Champaign, IL, USA
+      year: Jan - Aug 2022
+      description:
+        - Contributed to Acto, an automatic end-to-end testing tool for cloud system operators (SOSP 2023).
 
 - title: Teaching Experience
   type: time_table
   contents:
-    - title: Microsoft Learn Student Ambassador
-      institution: Microsoft, Beijing, China
-      year: Nov 2021 - Present
-      description:
-        - Having struggled with learning tools for programming, I want to help others to learn programming more efficiently by helping them understand the toolchain better.
-        - Taught basics concepts of linux, git, github, windows subsystem for linux and many more to students in my university (many of them are first time programmers from non-CS majors). Teaching materials credited to MIT 6.NULL and Microsoft Learn
-        - Arranged workshops to help individual students with specific problems they are facing.
-        - Attended and help organized experience-sharing events to share useful suggestions on many topics, including learning, career, and life.
-    - title: Unimate - Teaching & Learning Assistant
-      institution: Zhejiang University International Business School, Haining, China
-      year: Oct 2021 - Jan 2022
-      description:
-        - Responsible for mentoring international students in the school who cannot come to China due to the pandemic.
-        - Hold TA sessions to help students with their assignments and exams.
-        - Organized bi-weekly events to help students to get to know each other and the school better.
-        - Rated privately as the best TA in the school by students.
+    - title: Graduate Student Instructor, CSE 582 (Advanced Operating Systems)
+      institution: University of Michigan, Ann Arbor, MI, USA
+      year: Fall 2025
+    - title: Teaching Assistant, ECE 428 (Distributed Systems)
+      institution: ZJU-UIUC Institute, Zhejiang University, Haining, China
+      year: Spring 2023
+
+- title: Academic Service
+  type: time_table
+  contents:
+    - year: 2027
+      items:
+        - Program Committee, SANER Tool Demo Track
+    - year: 2026
+      items:
+        - Reviewer, ACM Transactions on Software Engineering and Methodology (TOSEM)
 
 - title: Honors and Awards
   type: time_table
   contents:
-    - year: 2022
+    - year: 2025
       items:
-        - Outstanding undergraduate student, Zhejiang University
-    - year: 2021
+        - OSDI Conference Travel Grant
+        - NSDI Conference Travel Grant
+    - year: 2024
       items:
-        - Golden Award of the 2021 Internet+ business plan competition for the project "City Brain as Distributed HPC Centers"
-        - Outstanding undergraduate student, Zhejiang University
-    - year: 2020
+        - Rackham Conference Travel Grant
+    - year: 2023
       items:
-        - scholarship for outstanding students (top 10% GPA), Zhejiang University
-        - Dean's List, Zhejiang University
-        - Outstanding undergraduate student, Zhejiang University
+        - SOSP Conference Travel Grant
+        - Stars of Tomorrow Award, Microsoft Research Asia
+    - year: 2020, 2021
+      items:
+        - Zhejiang University Scholarship

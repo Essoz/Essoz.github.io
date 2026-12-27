@@ -52,19 +52,25 @@ academic_service:
   - role: Program Committee
     venue: SANER 2027, Tool Demo Track
   - role: Journal Reviewer
-    venue: ACM Transactions on Software Engineering and Methodology (TOSEM)
+    venue: ACM Transactions on Software Engineering and Methodology (TOSEM), 2026
 
 mentoring:
   description: I’m happy to talk with undergraduates and students from groups underrepresented in computing about getting started in research, finding a lab, or deciding whether grad school is right for them.
   invitation: If you’d like to chat, email me a few lines about yourself and what’s on your mind. No polished research plan needed.
 
 recent:
+  - date: Dec 2026
+    datetime: 2026-12
+    text: Served as a reviewer for ACM TOSEM.
+  - date: Nov 2026
+    datetime: 2026-11
+    text: DistDebug-Bench accepted to NeurIPS 2026 (Evaluations and Datasets Track).
   - date: Mar 2026
     datetime: 2026-03
-    text: Comfey accepted to the FSE Industry Track.
-  - date: Sep 2025
-    datetime: 2025-09
-    text: TrainCheck at PyTorch Conference 2025.
+    text: Comfey accepted to the FSE 2026 Industry Track.
+  - date: Mar 2026
+    datetime: 2026-03
+    text: Presented TrainCheck at SREcon26 Americas.
 
 email: jyuxuan@umich.edu
 scholar_url: https://scholar.google.com/citations?user=7Kh7G2AAAAAJ
